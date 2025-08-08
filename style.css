@@ -1,0 +1,41 @@
+body {
+  font-family: sans-serif;
+  background-color: #d9487b;
+  color: #333;
+  padding: 20px;
+}
+
+h1 {
+  color: #edebec;
+  text-align: center;
+}
+
+nav ul {
+  color:#edebec
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fafafa;
+  font-weight: bold;
+  padding: 10px 20px;
+  background-color: #e8a5ab;
+  border-radius: 8px;
+}
+
+nav ul li a:hover {
+  background-color: #e5989b;
+  color: white;
+}
+
+
+
+
